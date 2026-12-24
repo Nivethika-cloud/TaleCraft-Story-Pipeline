@@ -14,8 +14,7 @@ Users can customize their stories by selecting genre, language, theme, ending ty
 - Normal and dialogue-based story formats
 - User authentication
 - StoryVault to save and revisit generated stories
-- AI-generated story illustrations through Story Flashcards
-
+- 
 ## 🧠 Multi-Agent Workflow
 
 TaleCraft uses four specialized AI agents:
